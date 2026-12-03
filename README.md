@@ -1,26 +1,26 @@
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-331%20hrs%203%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-341%20hrs%2048%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-252.33%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-258.44%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                53907 commits       ██████████░░░░░░░░░░░░░░░   40.61 % 
-🌆 Daytime                70467 commits       █████████████░░░░░░░░░░░░   53.09 % 
-🌃 Evening                5473 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   04.12 % 
-🌙 Night                  2896 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   02.18 % 
+🌞 Morning                55815 commits       ██████████░░░░░░░░░░░░░░░   40.05 % 
+🌆 Daytime                73083 commits       █████████████░░░░░░░░░░░░   52.44 % 
+🌃 Evening                6833 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   04.90 % 
+🌙 Night                  3627 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   02.60 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   30811 commits       ██████░░░░░░░░░░░░░░░░░░░   23.21 % 
-Tuesday                  32922 commits       ██████░░░░░░░░░░░░░░░░░░░   24.80 % 
-Wednesday                19578 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.75 % 
-Thursday                 26544 commits       █████░░░░░░░░░░░░░░░░░░░░   20.00 % 
-Friday                   18372 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.84 % 
-Saturday                 2744 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   02.07 % 
-Sunday                   1772 commits        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.33 % 
+Monday                   31881 commits       ██████░░░░░░░░░░░░░░░░░░░   22.88 % 
+Tuesday                  34156 commits       ██████░░░░░░░░░░░░░░░░░░░   24.51 % 
+Wednesday                20664 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.83 % 
+Thursday                 27897 commits       █████░░░░░░░░░░░░░░░░░░░░   20.02 % 
+Friday                   18778 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.47 % 
+Saturday                 3259 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   02.34 % 
+Sunday                   2723 commits        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.95 % 
 ```
 
 
@@ -28,52 +28,52 @@ Sunday                   1772 commits        ░░░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-TypeScript               28 hrs 44 mins      ████████████░░░░░░░░░░░░░   47.14 % 
-Markdown                 18 hrs 24 mins      ████████░░░░░░░░░░░░░░░░░   30.20 % 
-Other                    4 hrs 39 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.65 % 
-YAML                     2 hrs 20 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.84 % 
-Terraform                1 hr 42 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.79 % 
+TypeScript               26 hrs 28 mins      ████████████░░░░░░░░░░░░░   46.69 % 
+Markdown                 16 hrs 11 mins      ███████░░░░░░░░░░░░░░░░░░   28.56 % 
+Other                    5 hrs 31 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.74 % 
+YAML                     2 hrs 19 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.11 % 
+Terraform                1 hr 42 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.00 % 
 
 🔥 Editors: 
-Claude Code              60 hrs 53 mins      █████████████████████████   99.86 % 
-Neovim                   5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
+Claude Code              56 hrs 27 mins      █████████████████████████   99.85 % 
+Neovim                   5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
 
 💻 Operating System: 
-Mac                      60 hrs 58 mins      █████████████████████████   100.00 % 
+Mac                      56 hrs 33 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 60 hrs 58 mins (100.0%)
+⏱ AI Coding Time: 56 hrs 33 mins (100.0%)
 
-✍️ 71,882 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 52,560 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 32,915,151 Input Tokens, 10,237,375 Output Tokens
+🔤 29,579,896 Input Tokens, 8,620,655 Output Tokens
 
-💵 $1135.35 Estimated AI Cost This Week
+💵 $979.06 Estimated AI Cost This Week
 
-🧠 15 AI Sessions, 491 AI Prompts
+🧠 17 AI Sessions, 649 AI Prompts
 
-Opus                     61,954 lines        ████████████████████████░   96.13 % 
-Sonnet                   2,494 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   03.87 % 
+Opus                     54,532 lines        ████████████████████████░   95.63 % 
+Sonnet                   2,494 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   04.37 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 1,340 characters per prompt
-🔁 Iterative Prompter — average 33 prompts per session
+📄 Detailed Prompter — average 1,092 characters per prompt
+🔁 Iterative Prompter — average 38 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
 
 ```text
-TypeScript               14 repos            ████░░░░░░░░░░░░░░░░░░░░░   16.47 % 
-Go                       6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.06 % 
-Shell                    5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 % 
-C#                       2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.35 % 
-Rust                     2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.35 % 
+TypeScript               13 repos            ████░░░░░░░░░░░░░░░░░░░░░   15.48 % 
+Go                       6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.14 % 
+Shell                    5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.95 % 
+C#                       2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.38 % 
+Rust                     2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.38 % 
 ```
 
 
