@@ -1,26 +1,26 @@
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-548%20hrs%2020%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-550%20hrs%207%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-681.98%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-690.04%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                267806 commits      ████████░░░░░░░░░░░░░░░░░   31.30 % 
-🌆 Daytime                326786 commits      ██████████░░░░░░░░░░░░░░░   38.19 % 
-🌃 Evening                154246 commits      █████░░░░░░░░░░░░░░░░░░░░   18.03 % 
-🌙 Night                  106804 commits      ███░░░░░░░░░░░░░░░░░░░░░░   12.48 % 
+🌞 Morning                273955 commits      ████████░░░░░░░░░░░░░░░░░   31.35 % 
+🌆 Daytime                332845 commits      ██████████░░░░░░░░░░░░░░░   38.09 % 
+🌃 Evening                157947 commits      █████░░░░░░░░░░░░░░░░░░░░   18.07 % 
+🌙 Night                  109108 commits      ███░░░░░░░░░░░░░░░░░░░░░░   12.49 % 
 ```
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   174262 commits      █████░░░░░░░░░░░░░░░░░░░░   20.37 % 
-Tuesday                  168041 commits      █████░░░░░░░░░░░░░░░░░░░░   19.64 % 
-Wednesday                120411 commits      ████░░░░░░░░░░░░░░░░░░░░░   14.07 % 
-Thursday                 138655 commits      ████░░░░░░░░░░░░░░░░░░░░░   16.20 % 
-Friday                   69228 commits       ██░░░░░░░░░░░░░░░░░░░░░░░   08.09 % 
-Saturday                 85188 commits       ██░░░░░░░░░░░░░░░░░░░░░░░   09.96 % 
-Sunday                   99857 commits       ███░░░░░░░░░░░░░░░░░░░░░░   11.67 % 
+Monday                   178532 commits      █████░░░░░░░░░░░░░░░░░░░░   20.43 % 
+Tuesday                  170814 commits      █████░░░░░░░░░░░░░░░░░░░░   19.55 % 
+Wednesday                123083 commits      ████░░░░░░░░░░░░░░░░░░░░░   14.09 % 
+Thursday                 140699 commits      ████░░░░░░░░░░░░░░░░░░░░░   16.10 % 
+Friday                   70729 commits       ██░░░░░░░░░░░░░░░░░░░░░░░   08.09 % 
+Saturday                 87224 commits       ██░░░░░░░░░░░░░░░░░░░░░░░   09.98 % 
+Sunday                   102774 commits      ███░░░░░░░░░░░░░░░░░░░░░░   11.76 % 
 ```
 
 
@@ -28,41 +28,41 @@ Sunday                   99857 commits       ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Markdown                 11 hrs 40 mins      █████████░░░░░░░░░░░░░░░░   35.95 % 
-Other                    4 hrs 25 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.61 % 
-Text                     3 hrs 36 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.12 % 
-Rust                     3 hrs 14 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.99 % 
-TypeScript               2 hrs 41 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.30 % 
+Markdown                 11 hrs 43 mins      █████████░░░░░░░░░░░░░░░░   34.22 % 
+Other                    4 hrs 25 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.90 % 
+Text                     3 hrs 36 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.54 % 
+Rust                     3 hrs 19 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.69 % 
+Python                   2 hrs 56 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.57 % 
 
 🔥 Editors: 
-Claude Code              32 hrs 28 mins      █████████████████████████   99.91 % 
-Neovim                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
+Claude Code              34 hrs 15 mins      █████████████████████████   99.92 % 
+Neovim                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
 
 💻 Operating System: 
-Mac                      32 hrs 29 mins      █████████████████████████   100.00 % 
+Mac                      34 hrs 16 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 32 hrs 29 mins (99.99%)
+⏱ AI Coding Time: 34 hrs 16 mins (99.99%)
 
-✍️ 30,072 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 34,096 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 90,992,034 Input Tokens, 10,958,931 Output Tokens
+🔤 92,204,787 Input Tokens, 11,165,984 Output Tokens
 
-💵 $1078.94 Estimated AI Cost This Week
+💵 $1105.16 Estimated AI Cost This Week
 
-🧠 10 AI Sessions, 226 AI Prompts
+🧠 11 AI Sessions, 252 AI Prompts
 
-Opus                     30,878 lines        █████████████████████████   98.51 % 
-Sonnet                   467 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.49 % 
+Opus                     35,760 lines        █████████████████████████   98.71 % 
+Sonnet                   467 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.29 % 
 Fable                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 1,211 characters per prompt
+📄 Detailed Prompter — average 1,104 characters per prompt
 🔁 Iterative Prompter — average 23 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -70,11 +70,11 @@ Haiku                    0 lines             ░░░░░░░░░░░�
 **I Mostly Code in Python** 
 
 ```text
-TypeScript               15 repos            ████░░░░░░░░░░░░░░░░░░░░░   17.24 % 
-Go                       6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.90 % 
-Shell                    5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.75 % 
-C#                       2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.30 % 
-Rust                     2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.30 % 
+TypeScript               15 repos            ████░░░░░░░░░░░░░░░░░░░░░   17.05 % 
+Go                       6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.82 % 
+Shell                    5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.68 % 
+C#                       2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
+Rust                     2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
 ```
 
 
